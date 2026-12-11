@@ -1,0 +1,7 @@
+Workshop Relief Job,Target Z-Depth,8-Bit Step Size (256 levels),True 16-Bit Step Size (65536 levels),Primary Standard,Source Published Date,Verified Date,Browser Preflight Tool
+MOPA Fiber Laser Brass Coin (LightBurn 3D Slice),2.5 - 3.0 mm,9.8 - 11.7 um/step,0.038 - 0.046 um/step,LightBurn 3D Sliced Image Mode,2024-06-01,2026-12-11,https://depthcarve.com/lightburn-depth-map
+Walnut / Maple Portrait Plaque (CNC Ball-Nose),6.0 mm,23.5 um/step,0.092 um/step,W3C PNG 2nd Ed IHDR bit_depth=16,2003-11-10,2026-12-11,https://depthcarve.com/cnc-relief-generator
+Deep Hardwood Sign / Memorial Relief,12.0 mm,47.1 um/step,0.183 um/step,Vectric Aspire / VCarve 3D Relief Import,2024-04-15,2026-12-11,https://depthcarve.com/aspire-depth-map
+Large Architectural Wall Panel (Carveco / Aspire),25.0 mm,98.0 um/step,0.381 um/step,Carveco Relief Clipart / 16-Bit TIFF-PNG,2024-03-01,2026-12-11,https://depthcarve.com/carveco-depth-map
+FDM / Resin 3D Printed Lithophane & Relief,3.2 - 5.0 mm,12.5 - 19.6 um/step,0.049 - 0.076 um/step,3MF Consortium Core Spec v1.2.3,2018-07-01,2026-12-11,https://depthcarve.com/image-to-stl
+Laser / CNC Contour Cutting Vector File,2D/2.5D Cutout,Closed polyline tolerance,AutoCAD R12 (AC1009) DXF + SVG,Autodesk AutoCAD R12 DXF Spec,1992-06-01,2026-12-11,https://depthcarve.com/tools/dxf-to-svg-converter
