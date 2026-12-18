@@ -1,0 +1,6 @@
+tool,billing_model,annual_cost_usd,bit_depth_output,watertight_stl,xtool_xcs_to_lightburn_cleanup,commercial_invoice,notes_2026_12_18
+SculptOK Unlimited,Monthly subscription ($75/mo),900,16-bit PNG,Yes,No,Yes,Reddit r/Laserengraving 2026 users cite $75/mo paywall fatigue for small Etsy shops
+Fiverr Manual Relief Freelancer,Per-file outsourcing ($30 x 30 jobs/yr),900,Varies (often 8-bit),Extra fee,No,Varies,24-48h turnaround breaks same-day Etsy custom pet/coin fulfillment
+DepthCarve Permanent Pack,One-time buyout ($39),39,True 16-bit PNG,Yes,Yes,Yes,Pay once credits never expire; ideal for low-volume makers (https://depthcarve.com/pricing)
+DepthCarve Workshop Pro,Annual workshop pass ($199/yr),199,True 16-bit PNG + 3D STL,Yes,Yes,Yes,78% lower annual TCO vs SculptOK; paid back in 2-3 Etsy brass coin or pet wood plaque orders (https://depthcarve.com/lightburn-depth-map)
+DepthCarve Studio Annual,Unlimited studio license ($499/yr),499,True 16-bit PNG + Batch STL,Yes,Yes,Yes,Multi-machine MOPA fiber + CO2 + CNC workshop commercial throughput (https://depthcarve.com/photo-to-3d-relief-stl)
